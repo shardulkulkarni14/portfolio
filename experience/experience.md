@@ -1,8 +1,13 @@
 # Experience
 
+## BoWatt GmbH, Munich, Germany
+**Applied AI Engineer**
+*2026 - Present*
+- Building agentic AI for requirements and systems engineering in manufacturing.
+
 ## MAindTec GmbH, Ingolstadt, Germany
-**Founding AI Engineer (formerly Chief Technology Officer)**
-*January 2026 - September 2026*
+**Chief Technology Officer (joined as AI and Software Engineer)**
+*2026*
 - Led end-to-end delivery of GenAI and agentic AI programmes for enterprise clients in manufacturing and automotive, from discovery and solution design through production rollout and adoption.
 - Built production multi-agent systems with LangGraph (tool calling, MCP, structured-output validation), including an agentic PMO automation capability built into the platform.
 - Built SpendSense, an AI price-benchmarking and cost-optimisation product, using LightGBM and Python from proof of concept to production flagship with measurable commercial impact.
@@ -12,7 +17,7 @@
 - Delivered 3 enterprise AI programmes end-to-end from discovery through deployment; led a team of 9 engineers across all functions.
 
 **Lead Solution Engineer, AI & DevOps**
-*June 2025 - December 2025*
+*2025*
 - Delivered end-to-end AI solutions for enterprise clients; led technical demos, scoping sessions, and architecture decisions.
 - Built AI for engineering drawings: automated analysis of 2D and 3D CAD and JT files for manufacturing and automotive clients.
 - Built document-intelligence pipelines that extract structured data from technical PDFs to power RAG.
@@ -20,7 +25,7 @@
 - Built agentic workflows with LangGraph; deployed scalable services on Azure with CI/CD and production monitoring.
 
 **AI & Software Engineer**
-*April 2025 - May 2025*
+*2025*
 - Built the company's first production data and AI application, and set up its early cloud and CI/CD foundations.
 - Built RAG-powered AI applications with LangChain and FastAPI; first production deployment on Azure with CI/CD.
 
